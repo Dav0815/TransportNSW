@@ -8,9 +8,9 @@ An OpenData account and API key is required to request the data. More informatio
 https://opendata.transport.nsw.gov.au/user-guide .
 
 ### Get the stop and line
-The libary will expect at least stop id to request the next leave events. The easieste way to get the ID is using Google Maps and clicking on one of the bus, train or ferry stops. The information pane one the left will show the relevant stop ID.
+The libary will expect at least stop id to request the next leave events. The easieste way to get the ID is using NSW Trip Planner (https://transportnsw.info/trip#/departures) and clicking on one of the bus, train or ferry stops. The information pane will show the relevant stop ID.
 
-Another source for the stop ID and line is  https://transportnsw.info/stops#/. It provides the option to search for a stop and the corresponding lines leaving from there. 
+Another source for the stop ID and line is https://transportnsw.info/stops#/. It provides the option to search for a stop and the corresponding lines leaving from there. 
 
 ### Sample Code
 The following example will request the next leave event for the bus route/line *199* from stop ID *209516*.
@@ -21,7 +21,7 @@ The source API details can be found here: https://opendata.transport.nsw.gov.au/
 **Code:**
 ```python
 from TransportNSW import TransportNSW
-ptnsw1 = TransportNSW.TransportNSW()
+tnsw = TransportNSW.TransportNSW()
 journey = tnsw.get_departures('209516', '199', '', 'YOUR_API_KEY')
 print(journey)
 ```

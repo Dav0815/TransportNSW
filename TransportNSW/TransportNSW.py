@@ -175,6 +175,7 @@ class TransportNSW(object):
         """Map the iconId to proper modes string."""
         modes = {
             1: "Train",
+            2: "Metro",
             4: "Lightrail",
             5: "Bus",
             7: "Coach",
